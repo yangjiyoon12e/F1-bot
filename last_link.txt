@@ -1,7 +1,3 @@
-https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_curfew_0.pdf
-https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_free_practice_3_classification.pdf
-https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_infringement_-_free_practice_3_deleted_lap_times.pdf
-https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_power_unit_information_v2.pdf
 https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_decision_-_qualifying_sc2-sc1_times.pdf
 https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_infringement_-_car_51_-_unnecessarily_impeding_of_car_5.pdf
 https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_p3_and_qualifying_scrutineering.pdf
@@ -48,3 +44,7 @@ https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_s
 https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_summons_-_car_63_-_leaving_the_track_and_gaining_an_advantage_by_car_1.pdf
 https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_race_scrutineering.pdf
 https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_decision_-_car_51_-_alleged_failing_to_follow_race_directors_instructions_-_practice_starts.pdf
+https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_infringement_-_race_deleted_lap_times.pdf
+https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_infringement_-_car_1_-_leaving_the_track_and_gaining_an_advantage.pdf
+https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_final_race_classification.pdf
+https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_championship_points.pdf
